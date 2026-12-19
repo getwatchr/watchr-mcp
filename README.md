@@ -1,5 +1,7 @@
 # Watchr MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-getwatchr-watchr-mcp-9e3bc343/badge.svg)](https://www.tensorblock.co/mcp/servers/github-getwatchr-watchr-mcp-9e3bc343)
+
 > Bring competitive intelligence and brand monitoring into your AI assistant. Ask Claude, Cursor, or any MCP-compatible client what your competitors did this week. Answers come straight from your [Watchr](https://www.watchr.ai) workspace.
 
 [Watchr](https://www.watchr.ai) is a competitive intelligence and brand monitoring platform. It watches your competitors' websites, ads, social posts, news, and other sources, then qualifies each signal against a prompt you define, so what you see is *relevant* movement, not noise.
